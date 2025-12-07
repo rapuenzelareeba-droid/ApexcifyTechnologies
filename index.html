@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apexcify Technologies - Innovative Tech Solutions</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+          <div class="logo">
+                <span>Apexcify</span>
+            </div>
+            <button class="mobile-menu-btn" id="mobileMenuBtn">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#portfolio" class="nav-link">Portfolio</a></li>
+                <li><a href="#services" class="nav-link">Services</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">Where Innovation Meets Excellence</h1>
+            <p class="hero-subtitle">Transforming ideas into cutting-edge technological solutions</p>
+            <button class="btn btn-primary"
+                onclick="document.getElementById('portfolio').scrollIntoView({ behavior: 'smooth' })">
+                Explore Our Work
+            </button>
+        </div>
+        <div class="hero-background"></div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-content">
+                <h2 class="section-title">About Apexcify</h2>
+                <p>We are a collective of innovative minds passionate about creating advanced technological solutions.
+                    Our expertise spans across various domains, from AI and cloud infrastructure to cybersecurity and
+                    digital transformation.</p>
+                <p>Our mission is to help businesses thrive in the digital age by providing cutting-edge technology
+                    services and strategic consulting.</p>
+            </div>
+            <div class="about-stats">
+                <div class="stat-item">
+                    <h3 class="stat-number" data-target="150">1</h3>
+                    <p>Projects Completed</p>
+                </div>
+                <div class="stat-item">
+                    <h3 class="stat-number" data-target="50">0</h3>
+                    <p>Team Members</p>
+                </div>
+                <div class="stat-item">
+                    <h3 class="stat-number" data-target="15">1</h3>
+                    <p>Years Experience</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="portfolio">
+        <div class="container">
+            <h2 class="section-title">Our Portfolio</h2>
+
+            <!-- Filters -->
+            <div class="filter-controls">
+                <button class="filter-btn active" data-filter="all">All Projects</button>
+                <button class="filter-btn" data-filter="web">Web Development</button>
+                <button class="filter-btn" data-filter="ai">AI Solutions</button>
+                <button class="filter-btn" data-filter="cloud">Cloud Infrastructure</button>
+                <button class="filter-btn" data-filter="security">Cybersecurity</button>
+            </div>
+
+            <!-- Portfolio Grid -->
+            <div class="portfolio-grid">
+                <!-- Web Development Projects -->
+                <div class="portfolio-item" data-category="web">
+                    <img src="./assats/4k-webcam.jpg" alt="E-commerce Platform">
+                    <div class="portfolio-overlay">
+                        <h3>E-Commerce Platform</h3>
+                        <p>Full-stack web application</p>
+                        <button class="btn btn-secondary" onclick="openLightbox(0)">View Project</button>
+                    </div>
+                </div>
+
+                <!-- AI Solutions Projects -->
+                <div class="portfolio-item" data-category="ai">
+                    <img src="./assats/desk-lamp.jpg" alt="AI Analytics Dashboard">
+                    <div class="portfolio-overlay">
+                        <h3>AI Analytics Platform</h3>
+                        <p>Intelligent data insights</p>
+                        <button class="btn btn-secondary" onclick="openLightbox(1)">View Project</button>
+                    </div>
+                </div>
+
+                <!-- Cloud Infrastructure -->
+                <div class="portfolio-item" data-category="cloud">
+                    <img src="./assats/4k-webcam.png" alt="Cloud Migration">
+                    <div class="portfolio-overlay">
+                        <h3>Cloud Infrastructure</h3>
+                        <p>Scalable cloud solutions</p>
+                        <button class="btn btn-secondary" onclick="openLightbox(2)">View Project</button>
+                    </div>
+                </div>
+
+                <!-- Cybersecurity -->
+                <div class="portfolio-item" data-category="security">
+                    <img src="./assats/mechanical-keyboard.png" alt="Security System">
+                    <div class="portfolio-overlay">
+                        <h3>Security Management System</h3>
+                        <p>Advanced threat detection</p>
+                        <button class="btn btn-secondary" onclick="openLightbox(3)">View Project</button>
+                    </div>
+                </div>
+
+                <!-- Web Development -->
+                <div class="portfolio-item" data-category="web">
+                    <img src="./assats/colorful-phone-case-display.png" alt="Mobile App">
+                    <div class="portfolio-overlay">
+                        <h3>Mobile Application</h3>
+                        <p>Cross-platform development</p>
+                        <button class="btn btn-secondary" onclick="openLightbox(4)">View Project</button>
+                    </div>
+                </div>
+
+                <!-- AI Solutions -->
+                <div class="portfolio-item" data-category="ai">
+                    <img src="./assats/portable-ssd.jpg" alt="NLP Solution">
+                    <div class="portfolio-overlay">
+                        <h3>NLP Chatbot Platform</h3>
+                        <p>Natural language processing</p>
+                        <button class="btn btn-secondary" onclick="openLightbox(5)">View Project</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <div class="container">
+            <h2 class="section-title">Our Services</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">💻</div>
+                    <h3>Web Development</h3>
+                    <p>Modern, responsive websites and applications built with cutting-edge technologies</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🤖</div>
+                    <h3>AI & Machine Learning</h3>
+                    <p>Intelligent solutions powered by advanced AI and machine learning algorithms</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">☁️</div>
+                    <h3>Cloud Solutions</h3>
+                    <p>Scalable cloud infrastructure and migration services</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🔒</div>
+                    <h3>Cybersecurity</h3>
+                    <p>Comprehensive security solutions to protect your digital assets</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">📊</div>
+                    <h3>Data Analytics</h3>
+                    <p>Transform raw data into actionable insights and strategic decisions</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🚀</div>
+                    <h3>Digital Transformation</h3>
+                    <p>Guide your business through digital evolution and innovation</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Let's Work Together</h2>
+            <form class="contact-form" id="contactForm" onsubmit="handleSubmit(event)">
+                <input type="text" placeholder="Your Name" required>
+                <input type="email" placeholder="Your Email" required>
+                <textarea placeholder="Your Message" rows="5" required></textarea>
+                <button type="submit" class="btn btn-primary">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Apexcify Technologies</h4>
+                    <p>Innovating the future, one solution at a time.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#portfolio">Portfolio</a></li>
+                        <li><a href="#services">Services</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Follow Us</h4>
+                    <div class="social-links">
+                        <a href="#">Twitter</a>
+                        <a href="#">LinkedIn</a>
+                        <a href="#">GitHub</a>
+                        <a href="#">Instagram</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Apexcify Technologies. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Lightbox Modal -->
+    <div id="lightbox" class="lightbox">
+        <div class="lightbox-content">
+            <span class="lightbox-close" onclick="closeLightbox()">&times;</span>
+            <button class="lightbox-nav prev" onclick="prevLightbox()">&#10094;</button>
+            <img id="lightboxImage" src="./assats//placeholder.svg" alt="Portfolio Project">
+            <button class="lightbox-nav next" onclick="nextLightbox()">&#10095;</button>
+            <div class="lightbox-info">
+                <h3 id="lightboxTitle">Project Title</h3>
+                <p id="lightboxDescription">Project description goes here</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
